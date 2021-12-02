@@ -2,7 +2,7 @@ Welcome to the osteaching wiki!
 
 后端同学更新接口文档
 
-- [数据库](https://github.com/KaltsitsPie/For-Her/wiki/数据库)
+- [数据库](https://github.com/Erewhon-Lucy/osteaching/wiki/数据库)
 
 - [学生表单表操作](https://github.com/Erewhon-Lucy/osteaching/wiki/学生表单表)
 
